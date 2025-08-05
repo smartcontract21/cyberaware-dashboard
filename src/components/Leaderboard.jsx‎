@@ -1,0 +1,18 @@
+export default function Leaderboard({ data }){
+  return(
+    <div className="bg-white/70 backdrop-blur-md border border-white/40 rounded-xl shadow
+                    p-4 max-h-[230px] overflow-y-auto">
+      <h3 className="font-semibold mb-2 text-center">المتصدرون (أعلى 10)</h3>
+      <ul className="divide-y divide-gray-100 text-sm">
+        {data.map((u,idx)=>(
+          <li key={u.name} className="flex justify-between py-1">
+            <span className="font-bold text-indigo-600">#{idx+1}</span>
+            <span>{u.name}</span>
+            <span className="opacity-60">{u.pts} pts</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+

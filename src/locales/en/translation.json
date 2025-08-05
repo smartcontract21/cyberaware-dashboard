@@ -1,0 +1,93 @@
+{
+  "general": {
+    "name": "Name",
+    "email": "Email",
+    "status": "Status",
+    "active": "Active",
+    "pending": "Pending",
+    "suspended": "Suspended",
+    "dashboard": "Dashboard",
+    "settings": "Settings",
+    "profile": "Profile",
+    "contact": "Contact",
+    "login": "Login",
+    "password": "Password",
+    "refresh": "Refresh"
+  },
+  
+  "navigation": {
+    "trainingCourses": "Training Courses",
+    "trainees": "Trainees",
+    "certificates": "Certificates",
+    "safeLab": "Safe Testing Lab",
+    "challengeCenter": "Challenge Center",
+    "leaderboard": "Leaderboard",
+    "smartAnalytics": "Smart Analytics",
+    "cyberNews": "Cyber Security News",
+    "my_courses": "My Courses",
+    "my_certificates": "My Certificates",
+    "simulation_tests": "Simulation Tests",
+    "my_challenges": "My Challenges"
+  },
+
+  "dashboard": {
+    "welcome": "👋 Welcome to Dashboard",
+    "completion_rate": "Completion Rate",
+    "course_completion_rate": "Course Completion Rate",
+    "latest_trainees": "Latest Trainees",
+    "courses_completed": "Courses Completed",
+    "certificates_earned": "Certificates Earned",
+    "average_score": "Average Score",
+    "challenges_completed": "Challenges Completed",
+    "weekly_progress": "Weekly Progress",
+    "latest_achievements": "Latest Achievements"
+  },
+
+  "auth": {
+    "login_title": "Login",
+    "forgot_password": "Forgot Password?",
+    "invalid_credentials": "Invalid Email or Password",
+    "logout": "Logout"
+  },
+
+  "cyber_tips": {
+    "_title": "Security Tip",
+    "connection_error": "Connection Error",
+    "default": "Use strong and unique passwords for each account",
+    "1": "Enable two-factor authentication for better security",
+    "2": "Avoid using public WiFi for sensitive transactions",
+    "3": "Update your software and systems regularly",
+    "4": "Be cautious of suspicious email messages",
+    "5": "Use VPN when connecting to untrusted networks"
+  },
+
+  "achievements": {
+    "phishing_certificate": "Phishing Awareness Certificate",
+    "security_analyst": "Certified Security Analyst",
+    "ctf_champion": "CTF Challenge Champion",
+    "latest": "Latest Achievements",
+    "view_all": "View All"
+  },
+
+  "leaderboard": {
+    "top_performers": "Top Performers",
+    "points": "Points",
+    "position": "Position",
+    "this_week": "This Week",
+    "this_month": "This Month",
+    "all_time": "All Time"
+  },
+
+  "notifications": {
+    "new_course": "New Course Available",
+    "achievement_unlocked": "New Achievement Unlocked",
+    "message_received": "New Message Received"
+  },
+
+  "status": {
+    "in_progress": "In Progress",
+    "completed": "Completed",
+    "not_started": "Not Started",
+    "expired": "Expired"
+  }
+}

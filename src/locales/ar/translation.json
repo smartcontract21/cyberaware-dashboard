@@ -1,0 +1,97 @@
+{
+  "general": {
+    "name": "الاسم",
+    "email": "البريد الإلكتروني",
+    "status": "الحالة",
+    "active": "نشط",
+    "pending": "قيد التفعيل",
+    "suspended": "موقوف",
+    "dashboard": "لوحة التحكم",
+    "settings": "الإعدادات",
+    "profile": "الملف الشخصي",
+    "contact": "اتصل بنا",
+    "login": "دخول",
+    "password": "كلمة المرور",
+    "refresh": "تحديث"
+  },
+  
+  "navigation": {
+    "trainingCourses": "الدورات التدريبية",
+    "trainees": "المتدربون",
+    "certificates": "الشهادات",
+    "safeLab": "مختبر التجارب",
+    "challengeCenter": "مركز التحديات",
+    "leaderboard": "لوحة الصدارة",
+    "smartAnalytics": "التحليلات الذكية",
+    "cyberNews": "أخبار الأمن السيبراني",
+    "my_courses": "دوراتي",
+    "my_certificates": "شهاداتي",
+    "simulation_tests": "اختبارات المحاكاة",
+    "my_challenges": "تحدياتي"
+  },
+
+  "dashboard": {
+    "welcome": "👋 مرحبًا بك في لوحة التحكم",
+    "completion_rate": "نسبة الإكمال",
+    "course_completion_rate": "معدل إكمال الدورات",
+    "latest_trainees": "أحدث المتدربين",
+    "courses_completed": "الدورات المكتملة",
+    "certificates_earned": "الشهادات المُحصَّلة",
+    "average_score": "متوسط الدرجة",
+    "challenges_completed": "التحديات المكتملة",
+    "weekly_progress": "التقدم الأسبوعي",
+    "latest_achievements": "آخر الإنجازات"
+  },
+
+  "auth": {
+    "login_title": "تسجيل الدخول",
+    "forgot_password": "نسيت كلمة المرور؟",
+    "invalid_credentials": "البريد أو كلمة المرور غير صحيحة",
+    "logout": "تسجيل الخروج"
+  },
+
+  "cyber_tips": {
+    "_title": "نصيحة أمنية",
+    "connection_error": "خطأ في الاتصال بالخادم",
+    "default": "استخدم كلمات مرور قوية وفريدة لكل حساب",
+    "1": "فعل المصادقة الثنائية لزيادة الأمان",
+    "2": "تجنب استخدام شبكات WiFi العامة للمعاملات الحساسة",
+    "3": "حدث برامجك وأنظمتك بانتظام",
+    "4": "احذر من رسائل البريد الإلكتروني المشبوهة",
+    "5": "استخدم شبكة VPN عند الاتصال بشبكات غير موثوقة",
+    "refresh_tip": "تحديث النصيحة"
+  },
+
+  "achievements": {
+    "phishing_certificate": "شهادة التصيد الاحتيالي",
+    "security_analyst": "محلل أمني معتمد",
+    "ctf_champion": "بطل تحديات الأمن السيبراني",
+    "latest": "آخر الإنجازات",
+    "view_all": "عرض الكل",
+    "certificate_earned": "حصلت على شهادة التصيّد بالأمس 👏"
+  },
+
+  "leaderboard": {
+    "title": "لوحة الصدارة",
+    "top_performers": "أفضل الأداء",
+    "points": "النقاط",
+    "position": "المركز",
+    "this_week": "هذا الأسبوع",
+    "this_month": "هذا الشهر",
+    "all_time": "كل الأوقات",
+    "no_data": "لا توجد بيانات متاحة"
+  },
+
+  "notifications": {
+    "new_course": "دورة جديدة متاحة",
+    "achievement_unlocked": "تم فتح إنجاز جديد",
+    "message_received": "رسالة جديدة"
+  },
+
+  "status": {
+    "in_progress": "قيد التقدم",
+    "completed": "مكتمل",
+    "not_started": "لم يبدأ بعد",
+    "expired": "منتهي الصلاحية"
+  }
+}

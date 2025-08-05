@@ -1,0 +1,9 @@
+{
+  "login_title": "Login",
+  "email": "Email",
+  "password": "Password",
+  "login": "Login",
+  "forgot_password": "Forgot Password?",
+  "invalid_credentials": "Invalid email or password"
+}
+
